@@ -111,4 +111,4 @@
 - [更新履歴](changelog.md)
 - [ページ一覧](000.md)
 - [お問い合わせ](info.md)
-- [原稿データ(GitHub)](https://github.com/stakiran/asdm)
+- [原稿データ(GitHub)](https://github.com/stakiran/asdm_public)
